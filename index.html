@@ -45,6 +45,11 @@
     ::-webkit-scrollbar-thumb:hover {
       background: #94a3b8;
     }
+    .home-card { min-height: 205px; }
+    .home-icon { display:inline-flex; align-items:center; justify-content:center; width:42px; height:42px; border-radius:14px; color:#fbcfe8; background:rgba(219,39,119,.16); border:1px solid rgba(244,114,182,.32); font-size:24px; font-weight:700; }
+    html:not(.dark) .home-card { background:#fff7fb !important; border-color:#f9a8d4 !important; }
+    html:not(.dark) .home-card h3 { color:#27212a !important; }
+    html:not(.dark) .home-card p { color:#716675 !important; }
   </style>
 
 
@@ -404,6 +409,33 @@ html.dark .kh-mark{background:linear-gradient(145deg,#4c263b,#21191f)!important;
 
   <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 space-y-6">
 
+    <!-- Painel inicial de navegação -->
+    <section id="home-launcher" class="space-y-5 py-5" aria-label="Menu principal">
+      <div class="text-center sm:text-left">
+        <p class="text-xs font-bold uppercase tracking-[.22em] text-pink-400">Bem-vindas</p>
+        <h2 class="mt-2 text-2xl sm:text-3xl font-extrabold tracking-tight text-slate-100">O que vamos organizar hoje?</h2>
+        <p class="mt-2 text-sm text-slate-400">Escolha uma área para abrir. Seus dados continuam salvos normalmente.</p>
+      </div>
+      <div class="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-3 gap-4">
+        <button type="button" data-open-tab="overview" class="home-card group text-left rounded-2xl border border-pink-500/30 bg-gradient-to-br from-pink-500/15 via-[#29282d] to-[#242326] p-5 sm:p-6 transition hover:-translate-y-0.5 hover:border-pink-400/70 hover:shadow-lg hover:shadow-pink-950/20 focus:outline-none focus:ring-2 focus:ring-pink-400">
+          <span class="home-icon">✓</span><h3 class="mt-4 text-lg font-bold text-slate-100">Checklist / Visão geral</h3><p class="mt-1 text-sm text-slate-400">Resumo do mês e acompanhamento das contas.</p><span class="mt-5 inline-block text-sm font-bold text-pink-300">Abrir seção ↗</span>
+        </button>
+        <button type="button" data-open-tab="incomes" class="home-card group text-left rounded-2xl border border-pink-500/30 bg-gradient-to-br from-pink-500/15 via-[#29282d] to-[#242326] p-5 sm:p-6 transition hover:-translate-y-0.5 hover:border-pink-400/70 hover:shadow-lg hover:shadow-pink-950/20 focus:outline-none focus:ring-2 focus:ring-pink-400">
+          <span class="home-icon">＋</span><h3 class="mt-4 text-lg font-bold text-slate-100">Cadastro de rendas</h3><p class="mt-1 text-sm text-slate-400">Inclua e acompanhe as entradas de dinheiro.</p><span class="mt-5 inline-block text-sm font-bold text-pink-300">Abrir seção ↗</span>
+        </button>
+        <button type="button" data-open-tab="expenses" class="home-card group text-left rounded-2xl border border-pink-500/30 bg-gradient-to-br from-pink-500/15 via-[#29282d] to-[#242326] p-5 sm:p-6 transition hover:-translate-y-0.5 hover:border-pink-400/70 hover:shadow-lg hover:shadow-pink-950/20 focus:outline-none focus:ring-2 focus:ring-pink-400">
+          <span class="home-icon">−</span><h3 class="mt-4 text-lg font-bold text-slate-100">Cadastro de despesas</h3><p class="mt-1 text-sm text-slate-400">Organize contas, categorias e pagamentos.</p><span class="mt-5 inline-block text-sm font-bold text-pink-300">Abrir seção ↗</span>
+        </button>
+        <button type="button" data-open-tab="analysis" class="home-card group text-left rounded-2xl border border-pink-500/30 bg-gradient-to-br from-pink-500/15 via-[#29282d] to-[#242326] p-5 sm:p-6 transition hover:-translate-y-0.5 hover:border-pink-400/70 hover:shadow-lg hover:shadow-pink-950/20 focus:outline-none focus:ring-2 focus:ring-pink-400">
+          <span class="home-icon">↗</span><h3 class="mt-4 text-lg font-bold text-slate-100">Análise e projeção</h3><p class="mt-1 text-sm text-slate-400">Veja comparativos e estimativas financeiras.</p><span class="mt-5 inline-block text-sm font-bold text-pink-300">Abrir seção ↗</span>
+        </button>
+        <button type="button" data-open-tab="goals" class="home-card group text-left rounded-2xl border border-pink-500/30 bg-gradient-to-br from-pink-500/15 via-[#29282d] to-[#242326] p-5 sm:p-6 transition hover:-translate-y-0.5 hover:border-pink-400/70 hover:shadow-lg hover:shadow-pink-950/20 focus:outline-none focus:ring-2 focus:ring-pink-400">
+          <span class="home-icon">♡</span><h3 class="mt-4 text-lg font-bold text-slate-100">Metas</h3><p class="mt-1 text-sm text-slate-400">Acompanhe objetivos, valores guardados e pendências.</p><span class="mt-5 inline-block text-sm font-bold text-pink-300">Abrir seção ↗</span>
+        </button>
+      </div>
+    </section>
+
+    <div id="app-workspace" class="hidden space-y-6">
     <!-- KPIs Principais do Mês -->
     <section aria-label="Indicadores principais do mês" class="grid grid-cols-1 md:grid-cols-3 gap-4">
       <!-- Renda Total do Mês -->
@@ -561,6 +593,7 @@ html.dark .kh-mark{background:linear-gradient(145deg,#4c263b,#21191f)!important;
 
     <!-- Navegação por Abas -->
     <nav aria-label="Seções do sistema" class="flex flex-wrap gap-2 bg-white p-1.5 rounded-2xl border border-slate-200/90 shadow-2xs">
+      <button id="home-btn" type="button" class="px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold text-pink-700 bg-pink-50 hover:bg-pink-100 border border-pink-200/70 transition">⌂ Início</button>
       <button data-tab="overview" type="button" class="tab-btn flex-1 min-w-[160px] px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold transition cursor-pointer bg-indigo-600 text-white shadow-xs">
         Checklist &amp; Visão Geral
       </button>
@@ -939,6 +972,7 @@ html.dark .kh-mark{background:linear-gradient(145deg,#4c263b,#21191f)!important;
         <p class="text-xs text-slate-500 mb-2">Simulação como despesa pontual, por ordem de prioridade, sem deixar o saldo do mês negativo.</p>
         <div id="an-suggest" class="space-y-2 text-sm"></div></div>
     </section>
+    </div><!-- /app-workspace -->
 
   </main>
 
@@ -2097,6 +2131,22 @@ html.dark .kh-mark{background:linear-gradient(145deg,#4c263b,#21191f)!important;
 
       // Event Listeners
       function bindEvents() {
+        const launcher = document.getElementById('home-launcher');
+        const workspace = document.getElementById('app-workspace');
+        const showSection = (tabName) => {
+          launcher.classList.add('hidden');
+          workspace.classList.remove('hidden');
+          setActiveTab(tabName);
+          window.scrollTo({ top: 0, behavior: 'smooth' });
+        };
+        document.querySelectorAll('[data-open-tab]').forEach((card) => {
+          card.addEventListener('click', () => showSection(card.getAttribute('data-open-tab')));
+        });
+        document.getElementById('home-btn').addEventListener('click', () => {
+          workspace.classList.add('hidden');
+          launcher.classList.remove('hidden');
+          window.scrollTo({ top: 0, behavior: 'smooth' });
+        });
         // Navegação de mês
         document.getElementById('prev-month-btn').addEventListener('click', () => {
           state.selectedMonth = shiftYYYYMM(state.selectedMonth, -1);
