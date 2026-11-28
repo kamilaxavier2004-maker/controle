@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <script>try{if(localStorage.getItem("kh_theme")==="light")document.documentElement.classList.remove("dark")}catch(e){}</script>
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Controle Financeiro — Kamila &amp; Hillary</title>
+  <title>Gestão Financeira — Kamila &amp; Hilary</title>
   <script src="https://cdn.tailwindcss.com"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -144,7 +144,7 @@
 /* Marca K&H: monograma claro em base grafite com detalhes rosados */
 .kh-mark{position:relative;display:flex;align-items:center;justify-content:center;overflow:hidden;border:1px solid #55515a;background:linear-gradient(145deg,#29272d,#151419);color:#f7f4f6;box-shadow:0 5px 14px rgba(0,0,0,.24);}
 .kh-mark:before{content:"";position:absolute;inset:4px;border:1px solid rgba(255,255,255,.12);border-radius:inherit;pointer-events:none}
-.kh-mark .kh-letters{font-family:Georgia,'Times New Roman',serif;font-size:1.02rem;font-weight:700;letter-spacing:-.08em;transform:translateX(-.16em);padding-right:7px;text-shadow:0 1px 2px #000}
+.kh-mark .kh-letters{font-family:Georgia,'Times New Roman',serif;font-size:1.02rem;font-weight:700;letter-spacing:-.04em;transform:none;padding-right:0;text-shadow:0 1px 2px #000}
 .kh-mark.large .kh-letters{font-size:1.1rem}
 </style>
 <style id="kh-charcoal-palette">
@@ -244,7 +244,7 @@ html.dark .kh-mark{background:linear-gradient(145deg,#4c263b,#21191f)!important;
             <select id="move-future-owner" class="w-full rounded-xl border border-slate-300 px-3.5 py-2.5 text-sm bg-white focus:border-indigo-500 focus:ring-2 focus:ring-indigo-200 outline-none">
               <option value="Casa">Casa (essencial)</option>
               <option value="Kamila">Kamila</option>
-              <option value="Hillary">Hillary</option>
+              <option value="Hilary">Hilary</option>
             </select>
           </div>
         </div>
@@ -315,8 +315,8 @@ html.dark .kh-mark{background:linear-gradient(145deg,#4c263b,#21191f)!important;
   <div id="auth-gate" class="fixed inset-0 z-[60] flex items-center justify-center bg-slate-50 p-4">
     <div class="bg-white rounded-2xl shadow-xl border border-slate-200 max-w-sm w-full p-6">
       <div class="flex items-center gap-3 mb-4">
-        <div class="kh-mark w-11 h-11 rounded-2xl shrink-0" aria-label="Kamila e Hillary"><span class="kh-letters">K<span style="font-size:.7em;letter-spacing:0">&amp;</span>H</span></div>
-        <div><h1 class="text-base font-extrabold text-slate-900 leading-tight">Controle Financeiro</h1><p class="text-xs text-slate-500">Kamila &amp; Hillary</p></div>
+        <div class="kh-mark w-11 h-11 rounded-2xl shrink-0" aria-label="Kamila e Hilary"><span class="kh-letters">K<span style="font-size:.7em;letter-spacing:0">&amp;</span>H</span></div>
+        <div><h1 class="text-base font-extrabold text-slate-900 leading-tight">Gestão Financeira</h1><p class="text-xs text-slate-500">Kamila &amp; Hilary</p></div>
       </div>
       <p id="gate-wait" class="text-sm text-slate-500 py-4">Verificando sessão...</p>
       <form id="gate-form" class="hidden space-y-3">
@@ -351,12 +351,12 @@ html.dark .kh-mark{background:linear-gradient(145deg,#4c263b,#21191f)!important;
         <!-- Identidade do Sistema -->
         <div class="flex items-center justify-between gap-3">
           <div class="flex items-center gap-3">
-            <div class="kh-mark large w-10 h-10 rounded-2xl shrink-0" aria-label="Kamila e Hillary">
+            <div class="kh-mark large w-10 h-10 rounded-2xl shrink-0" aria-label="Kamila e Hilary">
               <span class="kh-letters">K<span style="font-size:.7em;letter-spacing:0">&amp;</span>H</span>
             </div>
             <div>
               <h1 class="text-base sm:text-lg font-extrabold tracking-tight text-slate-900 leading-tight">
-                Controle Financeiro — Kamila &amp; Hillary
+                Gestão Financeira — Kamila &amp; Hilary
               </h1>
               <p class="text-xs text-slate-500">
                 Gestão mensal financeira
@@ -418,7 +418,7 @@ html.dark .kh-mark{background:linear-gradient(145deg,#4c263b,#21191f)!important;
           R$ 0,00
         </div>
         <p id="kpi-income-breakdown" class="mt-1.5 text-xs text-slate-500">
-          Kamila: R$ 0,00 • Hillary: R$ 0,00
+          Kamila: R$ 0,00 • Hilary: R$ 0,00
         </p>
       </div>
 
@@ -434,7 +434,7 @@ html.dark .kh-mark{background:linear-gradient(145deg,#4c263b,#21191f)!important;
           R$ 0,00
         </div>
         <p id="kpi-expense-breakdown" class="mt-1.5 text-xs text-slate-500">
-          Casa: R$ 0,00 • Kamila: R$ 0,00 • Hillary: R$ 0,00
+          Casa: R$ 0,00 • Kamila: R$ 0,00 • Hilary: R$ 0,00
         </p>
       </div>
 
@@ -470,7 +470,7 @@ html.dark .kh-mark{background:linear-gradient(145deg,#4c263b,#21191f)!important;
         </div>
       </div>
 
-      <!-- Cards Individuais: Kamila e Hillary -->
+      <!-- Cards Individuais: Kamila e Hilary -->
       <div class="grid grid-cols-1 lg:grid-cols-2 gap-4">
         <!-- Card Kamila -->
         <div class="rounded-2xl border border-indigo-100 bg-gradient-to-br from-indigo-50/50 via-white to-white p-4 sm:p-5">
@@ -503,13 +503,13 @@ html.dark .kh-mark{background:linear-gradient(145deg,#4c263b,#21191f)!important;
           </dl>
         </div>
 
-        <!-- Card Hillary -->
+        <!-- Card Hilary -->
         <div class="rounded-2xl border border-amber-100 bg-gradient-to-br from-amber-50/50 via-white to-white p-4 sm:p-5">
           <div class="flex items-center justify-between mb-3">
             <div class="flex items-center gap-2.5">
               <span class="w-8 h-8 rounded-xl bg-amber-500 text-white font-bold text-xs flex items-center justify-center">H</span>
               <div>
-                <h3 class="text-sm font-bold text-slate-900">Hillary</h3>
+                <h3 class="text-sm font-bold text-slate-900">Hilary</h3>
                 <p class="text-[11px] text-slate-500">Renda individual − 50% de todas as despesas</p>
               </div>
             </div>
@@ -598,7 +598,7 @@ html.dark .kh-mark{background:linear-gradient(145deg,#4c263b,#21191f)!important;
                 <option value="all">Titular: Todas</option>
                 <option value="Casa">Casa (essencial)</option>
                 <option value="Kamila">Kamila</option>
-                <option value="Hillary">Hillary</option>
+                <option value="Hilary">Hilary</option>
               </select>
             </div>
           </div>
@@ -671,7 +671,7 @@ html.dark .kh-mark{background:linear-gradient(145deg,#4c263b,#21191f)!important;
                 <label for="income-owner" class="block text-xs font-semibold text-slate-700 mb-1">Titular</label>
                 <select id="income-owner" class="w-full rounded-xl border border-slate-300 px-3.5 py-2.5 text-sm bg-white focus:border-emerald-500 focus:ring-2 focus:ring-emerald-200 outline-none">
                   <option value="Kamila">Kamila</option>
-                  <option value="Hillary">Hillary</option>
+                  <option value="Hilary">Hilary</option>
                 </select>
               </div>
             </div>
@@ -739,7 +739,7 @@ html.dark .kh-mark{background:linear-gradient(145deg,#4c263b,#21191f)!important;
                 <select id="expense-owner" class="w-full rounded-xl border border-slate-300 px-3.5 py-2.5 text-sm bg-white focus:border-indigo-500 focus:ring-2 focus:ring-indigo-200 outline-none">
                   <option value="Casa">Casa (essencial)</option>
                   <option value="Kamila">Kamila</option>
-                  <option value="Hillary">Hillary</option>
+                  <option value="Hilary">Hilary</option>
                 </select>
               </div>
             </div>
@@ -800,7 +800,7 @@ html.dark .kh-mark{background:linear-gradient(145deg,#4c263b,#21191f)!important;
               <option value="completed_installments">Parcelamentos encerrados</option>
               <option value="Casa">Apenas Casa</option>
               <option value="Kamila">Apenas Kamila</option>
-              <option value="Hillary">Apenas Hillary</option>
+              <option value="Hilary">Apenas Hilary</option>
             </select>
           </div>
 
@@ -900,7 +900,7 @@ html.dark .kh-mark{background:linear-gradient(145deg,#4c263b,#21191f)!important;
                 <select id="future-owner" class="w-full rounded-xl border border-slate-300 bg-white px-3.5 py-2 text-sm focus:border-rose-500 focus:ring-2 focus:ring-rose-200 outline-none">
                   <option value="Casa">Casa (essencial)</option>
                   <option value="Kamila">Kamila</option>
-                  <option value="Hillary">Hillary</option>
+                  <option value="Hilary">Hilary</option>
                 </select>
               </div>
 
@@ -1211,7 +1211,7 @@ html.dark .kh-mark{background:linear-gradient(145deg,#4c263b,#21191f)!important;
           activeIncomes.filter((i) => i.owner === 'Kamila').reduce((acc, i) => acc + Number(i.amount || 0), 0)
         );
         const hillaryIncome = roundCents(
-          activeIncomes.filter((i) => i.owner === 'Hillary').reduce((acc, i) => acc + Number(i.amount || 0), 0)
+          activeIncomes.filter((i) => i.owner === 'Hilary').reduce((acc, i) => acc + Number(i.amount || 0), 0)
         );
         const totalIncome = roundCents(kamilaIncome + hillaryIncome);
 
@@ -1244,7 +1244,7 @@ html.dark .kh-mark{background:linear-gradient(145deg,#4c263b,#21191f)!important;
         );
         const hillaryOwnExpenses = roundCents(
           activeExpenseItems
-            .filter((x) => x.expense.owner === 'Hillary')
+            .filter((x) => x.expense.owner === 'Hilary')
             .reduce((acc, x) => acc + Number(x.expense.amount || 0), 0)
         );
 
@@ -1304,14 +1304,14 @@ html.dark .kh-mark{background:linear-gradient(145deg,#4c263b,#21191f)!important;
         // Renda Total
         document.getElementById('kpi-total-income').textContent = formatBRL(summary.totalIncome);
         document.getElementById('kpi-income-breakdown').textContent =
-          `Kamila: ${formatBRL(summary.kamilaIncome)} • Hillary: ${formatBRL(summary.hillaryIncome)}`;
+          `Kamila: ${formatBRL(summary.kamilaIncome)} • Hilary: ${formatBRL(summary.hillaryIncome)}`;
 
         // Despesas Totais
         document.getElementById('kpi-total-expense').textContent = formatBRL(summary.totalExpenses);
         document.getElementById('kpi-expense-count').textContent =
           `${summary.activeExpenseItems.length} ${summary.activeExpenseItems.length === 1 ? 'conta' : 'contas'}`;
         document.getElementById('kpi-expense-breakdown').textContent =
-          `Casa: ${formatBRL(summary.houseExpensesTotal)} • Kamila: ${formatBRL(summary.kamilaOwnExpenses)} • Hillary: ${formatBRL(summary.hillaryOwnExpenses)}`;
+          `Casa: ${formatBRL(summary.houseExpensesTotal)} • Kamila: ${formatBRL(summary.kamilaOwnExpenses)} • Hilary: ${formatBRL(summary.hillaryOwnExpenses)}`;
 
         // Saldo Livre / Déficit
         const balanceCard = document.getElementById('kpi-balance-card');
@@ -1370,7 +1370,7 @@ html.dark .kh-mark{background:linear-gradient(145deg,#4c263b,#21191f)!important;
           kBadgeEl.textContent = `Falta: ${formatBRL(Math.abs(summary.kamilaBalance))}`;
         }
 
-        // Hillary
+        // Hilary
         document.getElementById('hillary-income').textContent = formatBRL(summary.hillaryIncome);
         document.getElementById('hillary-share-expense').textContent = formatBRL(summary.hillaryTotalResponsibility);
         document.getElementById('hillary-own-expense-hint').textContent =
@@ -1418,7 +1418,7 @@ html.dark .kh-mark{background:linear-gradient(145deg,#4c263b,#21191f)!important;
         if (owner === 'Kamila') {
           return '<span class="inline-flex items-center px-2 py-0.5 rounded-lg text-[11px] font-bold bg-violet-50 text-violet-700 border border-violet-200/70">Kamila</span>';
         }
-        return '<span class="inline-flex items-center px-2 py-0.5 rounded-lg text-[11px] font-bold bg-amber-50 text-amber-800 border border-amber-200/70">Hillary</span>';
+        return '<span class="inline-flex items-center px-2 py-0.5 rounded-lg text-[11px] font-bold bg-amber-50 text-amber-800 border border-amber-200/70">Hilary</span>';
       }
 
       function getTypeBadge(type, label) {
@@ -1553,7 +1553,7 @@ html.dark .kh-mark{background:linear-gradient(145deg,#4c263b,#21191f)!important;
           listEl.innerHTML = `
             <div class="text-center py-10 px-4 rounded-2xl border border-dashed border-slate-200 bg-slate-50/60">
               <p class="text-sm font-semibold text-slate-700">Nenhuma renda cadastrada ainda.</p>
-              <p class="text-xs text-slate-500 mt-1">Use o formulário ao lado para cadastrar as rendas da Kamila e da Hillary.</p>
+              <p class="text-xs text-slate-500 mt-1">Use o formulário ao lado para cadastrar as rendas da Kamila e da Hilary.</p>
             </div>
           `;
           return;
@@ -1631,7 +1631,7 @@ html.dark .kh-mark{background:linear-gradient(145deg,#4c263b,#21191f)!important;
           const f = state.filters.expenseCatalog;
           if (f === 'active_in_month') return info.active;
           if (f === 'completed_installments') return expense.type === 'parcelada' && info.isCompleted;
-          if (f === 'Casa' || f === 'Kamila' || f === 'Hillary') return expense.owner === f;
+          if (f === 'Casa' || f === 'Kamila' || f === 'Hilary') return expense.owner === f;
           return true;
         });
 
@@ -2374,7 +2374,7 @@ html.dark .kh-mark{background:linear-gradient(145deg,#4c263b,#21191f)!important;
         $('edit-title').textContent = kind === 'income' ? 'Editar renda' : 'Editar despesa';
         $('edit-desc').value = it.description || '';
         $('edit-valor').value = Number(it.amount || 0).toFixed(2);
-        const owners = kind === 'income' ? ['Kamila', 'Hillary'] : ['Casa', 'Kamila', 'Hillary'];
+        const owners = kind === 'income' ? ['Kamila', 'Hilary'] : ['Casa', 'Kamila', 'Hilary'];
         $('edit-owner').innerHTML = owners.map((o) => `<option value="${o}">${o}</option>`).join('');
         $('edit-owner').value = it.owner;
         $('edit-start').value = it.startMonth || '';
