@@ -140,14 +140,44 @@
     [class~="via-white"]{background-color:#172033!important;background-image:none!important}
     }
   </style>
-<style>
-/* Identidade visual KH com as cores da bandeira lésbica */
-.kh-mark{position:relative;display:flex;align-items:center;justify-content:center;overflow:hidden;border:1px solid #f2c9d8;background:linear-gradient(145deg,#fff7fa 0%,#ffe5ef 48%,#f7d6e7 100%);color:#8e3157;box-shadow:0 4px 12px rgba(173,65,112,.14);}
-.kh-mark .kh-letters{font-family:Georgia,'Times New Roman',serif;font-size:1.03rem;font-weight:700;letter-spacing:-.12em;transform:translateX(-.04em);}
-.kh-mark .kh-stripe{position:absolute;left:0;right:0;bottom:0;height:4px;background:linear-gradient(to right,#d62900 0 20%,#ff9b55 20% 40%,#fff 40% 60%,#d362a4 60% 80%,#a50062 80% 100%);}
-.kh-mark.large .kh-letters{font-size:1.12rem}
+<style id="kh-brand">
+/* Marca K&H: base grafite, monograma claro e detalhe discreto da bandeira lésbica */
+.kh-mark{position:relative;display:flex;align-items:center;justify-content:center;overflow:hidden;border:1px solid #55515a;background:linear-gradient(145deg,#29272d,#151419);color:#f7f4f6;box-shadow:0 5px 14px rgba(0,0,0,.24);}
+.kh-mark:before{content:"";position:absolute;inset:4px;border:1px solid rgba(255,255,255,.12);border-radius:inherit;pointer-events:none}
+.kh-mark .kh-letters{font-family:Georgia,'Times New Roman',serif;font-size:1.02rem;font-weight:700;letter-spacing:-.08em;transform:translateX(-.03em);text-shadow:0 1px 2px #000}
+.kh-mark .kh-stripe{position:absolute;left:0;top:0;bottom:0;width:4px;background:linear-gradient(to bottom,#d62900 0 20%,#ff9b55 20% 40%,#fff 40% 60%,#d362a4 60% 80%,#a50062 80% 100%)}
+.kh-mark.large .kh-letters{font-size:1.1rem}
 </style>
-</head>
+<style id="kh-charcoal-palette">
+/* Grafite e cinza como base; cores da bandeira apenas em acentos pequenos */
+html.dark body{background:#171719!important;color:#f1eff2!important}
+html.dark header,html.dark nav{background:#222225!important}
+html.dark [class~="bg-white"],html.dark [class~="bg-white/90"],html.dark [class~="bg-white/95"]{background-color:#252528!important}
+html.dark [class~="bg-slate-50"],html.dark [class~="bg-slate-50/60"],html.dark [class~="bg-slate-50/70"]{background-color:#2b2b2f!important}
+html.dark [class~="bg-slate-100"]{background-color:#343438!important}
+html.dark [class~="bg-slate-200"]{background-color:#414147!important}
+html.dark [class~="border-slate-100"],html.dark [class~="border-slate-200"],html.dark [class~="border-slate-200/70"],html.dark [class~="border-slate-200/80"],html.dark [class~="border-slate-200/90"],html.dark [class~="border-slate-300"]{border-color:#48484f!important}
+html.dark [class~="text-slate-900"],html.dark [class~="text-slate-800"],html.dark [class~="text-slate-700"],html.dark [class~="text-slate-600"]{color:#eeeaf0!important}
+html.dark [class~="text-slate-500"],html.dark [class~="text-slate-400"]{color:#b9b5be!important}
+html.dark [class~="bg-indigo-600"],html.dark [class~="bg-indigo-700"]{background-color:#55515a!important}
+html.dark [class~="text-indigo-700"],html.dark [class~="text-indigo-800"],html.dark [class~="text-indigo-900"],html.dark [class~="text-sky-700"]{color:#e1dbe1!important}
+html.dark [class~="bg-indigo-50"],html.dark [class~="bg-indigo-50/70"],html.dark [class~="bg-indigo-100"],html.dark [class~="bg-sky-50"]{background-color:#343238!important}
+html.dark [class~="border-indigo-100"],html.dark [class~="border-indigo-100/80"],html.dark [class~="border-indigo-200/60"],html.dark [class~="border-indigo-200/70"],html.dark [class~="border-indigo-200/80"],html.dark [class~="border-indigo-300"],html.dark [class~="border-sky-200/70"]{border-color:#55515a!important}
+html.dark [class~="bg-amber-500"],html.dark [class~="bg-amber-600"]{background-color:#a36c4c!important}
+html.dark [class~="bg-amber-50"],html.dark [class~="bg-amber-100"]{background-color:#3a302d!important}
+html.dark [class~="text-amber-700"],html.dark [class~="text-amber-800"]{color:#e4b99e!important}
+html.dark [class~="bg-rose-50"],html.dark [class~="bg-rose-100"]{background-color:#392b32!important}
+html.dark [class~="text-rose-700"],html.dark [class~="text-rose-800"]{color:#e9a8c2!important}
+html.dark [class~="bg-emerald-50"],html.dark [class~="bg-emerald-100"]{background-color:#2d3732!important}
+html.dark [class~="text-emerald-700"],html.dark [class~="text-emerald-800"]{color:#b8d7c8!important}
+html.dark [class~="bg-violet-50"]{background-color:#302d33!important}
+html.dark [class~="text-violet-700"]{color:#d8c6d4!important}
+html.dark [class~="from-indigo-50/50"],html.dark [class~="from-amber-50/50"]{background-color:#2b2b2f!important;background-image:none!important}
+html.dark [class~="via-white"],html.dark [class~="to-white"]{background-color:#252528!important;background-image:none!important}
+html.dark input[class],html.dark select[class],html.dark textarea[class]{background:#303035!important;color:#f5f2f6!important;border-color:#55515a!important}
+html.dark input::placeholder,html.dark textarea::placeholder{color:#aaa5af!important}
+html.dark input:focus,html.dark select:focus,html.dark textarea:focus{outline-color:#c17a9d!important}
+</style>\n</head>
 <body class="min-h-screen bg-slate-50 text-slate-800 antialiased selection:bg-indigo-100 selection:text-indigo-900">
 
   <!-- Toast / Banner de Notificação (sem alert/confirm nativos) -->
@@ -395,11 +425,11 @@
         </p>
       </div>
 
-      <!-- Saldo Livre (Sobra) ou Déficit (Quanto Falta) -->
+      <!-- Saldo Livre ou Déficit (Quanto Falta) -->
       <div id="kpi-balance-card" class="bg-white rounded-2xl border border-slate-200/90 p-5 shadow-2xs relative overflow-hidden transition-colors">
         <div class="flex items-center justify-between">
           <span id="kpi-balance-badge" class="text-xs font-bold uppercase tracking-wider text-emerald-700 bg-emerald-50 px-2.5 py-1 rounded-full border border-emerald-200/70">
-            Saldo Livre (Sobra)
+            Saldo Livre
           </span>
           <span id="kpi-balance-status-pill" class="text-[11px] font-bold px-2 py-0.5 rounded-lg bg-emerald-100 text-emerald-800">
             No azul
@@ -1280,7 +1310,7 @@
         if (summary.balance >= 0) {
           balanceCard.className = 'bg-white rounded-2xl border border-emerald-200/90 p-5 shadow-2xs relative overflow-hidden transition-colors';
           balanceBadge.className = 'text-xs font-bold uppercase tracking-wider text-emerald-700 bg-emerald-50 px-2.5 py-1 rounded-full border border-emerald-200/70';
-          balanceBadge.textContent = 'Saldo Livre (Sobra)';
+          balanceBadge.textContent = 'Saldo Livre';
           balancePill.className = 'text-[11px] font-bold px-2 py-0.5 rounded-lg bg-emerald-100 text-emerald-800';
           balancePill.textContent = summary.balance > 0 ? 'Vai sobrar' : 'Fecha zerado';
           balanceValue.className = 'mt-3 text-2xl sm:text-3xl font-extrabold text-emerald-700 tracking-tight';
